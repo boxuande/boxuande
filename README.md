@@ -82,12 +82,9 @@
 <a href="https://boxuande.github.io/my-resume/">
   <img src="https://img.shields.io/badge/Resume-在线简历-2563EB?style=flat-square&logo=readme&logoColor=white" alt="resume" />
 </a>
-<!-- 补上邮箱后取消下面这段注释，把 your-email@example.com 换成真实邮箱 -->
-<!--
-<a href="mailto:your-email@example.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="email" />
+<a href="mailto:3371689784@qq.com">
+  <img src="https://img.shields.io/badge/Email-3371689784@qq.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="email" />
 </a>
--->
 
 </div>
 
