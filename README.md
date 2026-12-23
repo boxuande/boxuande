@@ -39,7 +39,7 @@
 ## 🚀 精选项目
 
 - [拾页 · shiye](https://github.com/boxuande/shiye) — Chrome 扩展（MV3），在侧边栏把公众号、知乎、掘金、CSDN、少数派、36氪、豆瓣的网页正文提取成干净的 Markdown，支持预览、复制与下载。
-- **CampusBook 校园二手书交易平台** — 前后端分离的校园二手书交易系统，含图书发布审核、下单、聊天、管理后台：[前端](https://github.com/boxuande/campus-book-frontend)（Vue 3 + TypeScript + Pinia + Element Plus） / [后端](https://github.com/boxuande/campus-book-backend)（Spring Boot + MyBatis-Plus + MySQL）。
+- **CampusBook 校园二手书交易平台** — 前后端分离的校园二手书交易系统，含图书发布审核、下单、聊天、管理后台：[前端](https://github.com/boxuande/campus-book-frontend)（Vue 3 + TypeScript + Pinia + Element Plus） / [后端](https://github.com/boxuande/campus_book)（Spring Boot + MyBatis-Plus + MySQL）。
 - [食遇记 · today-eat-what](https://github.com/boxuande/today-eat-what) — 微信小程序，按场景 × 心情 × 时间智能推荐菜谱，带餐桌日记打卡、收藏、做法详情和时段感知。
 - [就地 · Local Toolbox](https://github.com/boxuande/tools) — 纯前端中文工具站，所有处理都在浏览器本地完成、不上传不登录；含繁简转换、图片切片打包、图表渲染、Excel 工具。
 - [轨迹的博客 · bronx-blog](https://github.com/boxuande/bronx-blog) — 基于 Astro 的个人博客，Markdown 写作，包含归档、分类、标签、搜索、RSS、站点地图和评论。
