@@ -61,7 +61,7 @@
 <br />
 
 <a href="https://github.com/boxuande">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=boxuande&theme=transparent&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com/?user=boxuande&theme=transparent&hide_border=true" alt="streak" />
 </a>
 
 </div>
